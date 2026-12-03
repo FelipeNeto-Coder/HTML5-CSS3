@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mídias em html5</HTML></title>
+</head>
+<body>
+    <h1>Imagens Dinâmicas</h1>
+    <p>Tente abrir em site em vários dispositivos diferentes ou simplesmente aumente e diminua o tamanho do seu navegador</p>
+
+    <picture>
+        <source media="(max-width: 700xp )" srcset="imagens/foto-p.png" type="imagens/png">
+        <source media="(max-width: 1050xp)" srcset="imagens/foto-m.png" type="imagens/png">
+        <img src="imagens/foto-g.png" alt="imagem flexivel">
+
+    </picture>
+
+    <h1>Reproduzindo áudio</h1>
+    <p>Vamos aprender a reproduzir áudio em HTML5.</p>
+    <audio src="midia/guanacast-33.mp3"> controls autoplay</audio>
+
+    <audio preload="auto">
+        
+      <source src="midia/guanacast-33.mp3" type="audio/mpeg"> 
+
+    </audio>
+       
+
+  
+    
+</body>
+</html>
